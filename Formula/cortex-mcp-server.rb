@@ -1,7 +1,7 @@
 class CortexMcpServer < Formula
   desc "Private, local memory engine for personal AI agents"
   homepage "https://github.com/gambletan/cortex"
-  version "1.8.0"
+  version "2.0.0"
   license "MIT"
 
   on_macos do
