@@ -1,23 +1,23 @@
 class CortexMcpServer < Formula
-  desc "Private, local memory engine for personal AI agents"
+  desc "Memory for AI agents that never leaves your device (local-first, MCP)"
   homepage "https://github.com/gambletan/cortex"
-  version "2.0.0"
+  version "2.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/gambletan/cortex/releases/download/v1.7.0/cortex-mcp-server-darwin-arm64.tar.gz"
-      sha256 "79fda0fab4609a2826e11806678d67cb9ee84d9663825cada263dd219cba465d"
+      url "https://github.com/gambletan/cortex/releases/download/v2.2.0/cortex-mcp-server-darwin-arm64.tar.gz"
+      sha256 "a0186d0c8e23b43ea146b33cc5f98619ac507a9e5816a42d9ecb5d0e5cd9217d"
     else
-      url "https://github.com/gambletan/cortex/releases/download/v1.7.0/cortex-mcp-server-darwin-x86_64.tar.gz"
-      sha256 "c161c9c932d5b1d15c6a3b916dc8dfd0f03f7dfb9f1687b298b963d2a3604702"
+      url "https://github.com/gambletan/cortex/releases/download/v2.2.0/cortex-mcp-server-darwin-x86_64.tar.gz"
+      sha256 "a923be8216444bbb50448bcdbaa29b762ad3a685add22f45ad5f4309e338f910"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/gambletan/cortex/releases/download/v1.7.0/cortex-mcp-server-linux-x86_64.tar.gz"
-      sha256 "dbac27f4cda2202548826b1c350703e6e429f636e52926a6b17c2d49a63f96de"
+      url "https://github.com/gambletan/cortex/releases/download/v2.2.0/cortex-mcp-server-linux-x86_64.tar.gz"
+      sha256 "17eb66c826b22cb05bb6c5e5a93e31866f2e4397ff2999f7859f4e3fe0fd2c5c"
     end
   end
 
